@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "puppy-music"
+version = "1.5.0"
+description = "小狗音乐：步进音序器、自动伴奏、音色/采样、自动化、歌词轨、效果预设/钢琴卷帘工具/多轨立体声混音/节拍音阶助手/MIDI导入/音频频谱分析/和弦检测，导出 WAV/MP3/MIDI/分轨（无广告）"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["musiccore"]
